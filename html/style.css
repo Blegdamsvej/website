@@ -15,12 +15,15 @@ body.landingpage {
 button {
     color: white;
     border: none;
-    padding: px 20px;
-    background-color: darkgrey;
+    padding: 5px 20px;
+    background-color: rgb(23, 23, 23);
     text-align: center;
     cursor: pointer;
     border-radius: 5%;
 }
+
+button:hover{
+    background-color: rgb(47, 47, 47);}
 
 ul {
     text-align: left;
