@@ -20,6 +20,10 @@ body.landingpage p {
     margin-top: 10px; margin-bottom: 30px;
 }
 
+p.page {
+    max-width: 1100px;
+}
+
 button {
     color: white;
     border: none;
@@ -32,7 +36,8 @@ button {
 }
 
 button:hover{
-    background-color: rgb(47, 47, 47);}
+    background-color: rgb(47, 47, 47);
+}
 
 ul {
     text-align: left;
@@ -53,4 +58,62 @@ img {
 ::selection {
   color: black;
   background: white;
+}
+
+div#navbar {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    width: 100%;
+    transform: translateX(-50%);
+    background-color: black;
+}
+
+#navbar ul { 
+    margin: 0; 
+    padding: 5px; 
+    list-style-type: none; 
+    text-align: center; 
+} 
+
+#navbar ul li {  
+    display: inline-block;
+}
+
+#navbar ul li img {
+    margin: 0;
+    height: 10px;
+    vertical-align: middle;
+}
+
+#navbar ul li a { 
+    text-decoration: none; 
+    color: white; 
+    display: inline-block;
+    padding: 5px 10px;
+} 
+
+#navbar ul li a:hover .icon {
+    background-color: rgb(134, 134, 134);
+}
+
+.icon {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+  background-color: white;
+
+  mask-size: contain;
+  -webkit-mask-size: contain;
+}
+
+.icon-home {
+  mask-image: url("/assets/icons/home-svgrepo-com.svg");
+  -webkit-mask-image: url("/assets/icons/home-svgrepo-com.svg");
+}
+
+.icon-linkedin {
+  mask-image: url("/assets/icons/linkedin-svgrepo-com.svg");
+  -webkit-mask-image: url("/assets/icons/linkedin-svgrepo-com.svg");
 }
