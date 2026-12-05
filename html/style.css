@@ -10,6 +10,7 @@ body {
 }
 
 button {
+    color: white;
     border: none;
     padding: px 20px;
     background-color: darkgrey;
