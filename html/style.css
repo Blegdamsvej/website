@@ -5,8 +5,11 @@ html {
 body {
     padding: 20px;
     color: white;
-    text-align: center;
     font-family: 'Courier New', Courier, monospace;
+}
+
+body.landingpage {
+    text-align: center;
 }
 
 button {
@@ -17,4 +20,8 @@ button {
     text-align: center;
     cursor: pointer;
     border-radius: 5%;
+}
+
+ul {
+    text-align: left;
 }
