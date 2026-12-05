@@ -12,6 +12,14 @@ body.landingpage {
     text-align: center;
 }
 
+body.landingpage h1 {
+    margin-bottom: 0px;
+}
+
+body.landingpage p {
+    margin-top: 10px; margin-bottom: 30px;
+}
+
 button {
     color: white;
     border: none;
@@ -27,4 +35,20 @@ button:hover{
 
 ul {
     text-align: left;
+}
+
+img {
+    display: block;
+    margin: auto;
+    width: 100%;
+    max-width: 600px;
+}
+
+::-moz-selection {
+  color: black;
+  background: white;
+}
+::selection {
+  color: black;
+  background: white;
 }
